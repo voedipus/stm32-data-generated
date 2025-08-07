@@ -690,6 +690,7 @@ pub const HDP: *mut () = 0x5002_a000usize as _;
 pub const DBGMCU: *mut () = 0x5008_1000usize as _;
 pub const HASH1: *mut () = 0x5400_2000usize as _;
 pub const RNG1: *mut () = 0x5400_3000usize as _;
+pub const GPIOZ: gpio::Gpio = unsafe { gpio::Gpio::from_ptr(0x5400_4000usize as _) };
 pub const MDMA: *mut () = 0x5800_0000usize as _;
 pub const FMC: *mut () = 0x5800_2000usize as _;
 pub const QUADSPI: quadspi::Quadspi = unsafe { quadspi::Quadspi::from_ptr(0x5800_3000usize as _) };

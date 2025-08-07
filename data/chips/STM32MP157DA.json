@@ -10241,6 +10241,15 @@
           }
         },
         {
+          "name": "GPIOZ",
+          "address": 1409302528,
+          "registers": {
+            "kind": "gpio",
+            "version": "v2",
+            "block": "GPIO"
+          }
+        },
+        {
           "name": "GPU",
           "address": 1493172224,
           "interrupts": [
@@ -18571,6 +18580,15 @@
         {
           "name": "GPIOK",
           "address": 1342226432,
+          "registers": {
+            "kind": "gpio",
+            "version": "v2",
+            "block": "GPIO"
+          }
+        },
+        {
+          "name": "GPIOZ",
+          "address": 1409302528,
           "registers": {
             "kind": "gpio",
             "version": "v2",

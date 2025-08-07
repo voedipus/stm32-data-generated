@@ -7,7 +7,12 @@ repository = "https://github.com/embassy-rs/stm32-data"
 description = "Peripheral Access Crate (PAC) for all STM32 chips, including metadata."
 
 # `cargo publish` is unable to figure out which .rs files are needed due to the include! magic.
-include = ["**/*.rs", "**/*.x", "Cargo.toml", "README.md"]
+include = [
+    "**/*.rs",
+    "**/*.x",
+    "Cargo.toml",
+    "README.md",
+]
 
 [package.metadata.docs.rs]
 features = ["stm32h755zi-cm7", "pac", "metadata"]
@@ -37,7 +42,6 @@ flavors = [
     { regex_feature = "stm32u5.*", target = "thumbv8m.main-none-eabihf" },
     { regex_feature = "stm32wb.*", target = "thumbv7em-none-eabi" },
     { regex_feature = "stm32wl.*", target = "thumbv7em-none-eabi" },
-    { regex_feature = "stm32mp.*", target = "thumbv7em-none-eabi" },
 ]
 
 [dependencies]
@@ -49,11 +53,11 @@ defmt = { version = "0.3.0", optional = true }
 default = ["pac"]
 
 # Build the actual PAC. Set by default.
-# If you just want the metadata, unset it with `default-features = false`.
+# If you just want the metadata, unset it with `default-features = false`. 
 pac = []
 
 # Build the chip metadata.
-# If set, a const `stm32_metapac::METADATA` will be exported, containing all the
+# If set, a const `stm32_metapac::METADATA` will be exported, containing all the 
 # metadata for the currently selected chip.
 metadata = []
 
